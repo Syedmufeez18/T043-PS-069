@@ -2,6 +2,12 @@
 
 Command-file driven Python 3.10+ back-end engine for scholarship screening, scheme precedence resolution, district reservation ranking, multi-run instalment disbursement with runtime gates, waitlist movement, and annual renewals.
 
+## Project Demo Video
+
+Watch the 5-minute demonstration of the project:
+
+[**Click here to watch the project demo video**](https://drive.google.com/file/d/1HXZy8OVVgdCYsTzfgIlTYPXbza-AVDrA/view?usp=sharing)
+
 ## Project Structure
 
 ```text
@@ -25,13 +31,13 @@ T043-PS-069/
 
 Run against the included sample data pack (`T043-PS-069-sample-data`) and export CSV reports to `output/`:
 
-```powershell
+```bash
 python main.py
 ```
 
 Custom input/output directories:
 
-```powershell
+```bash
 python main.py --data-dir path\to\data --output-dir path\to\output
 ```
 
@@ -45,6 +51,6 @@ python main.py --data-dir path\to\data --output-dir path\to\output
 
 ## How to Run Tests
 
-```powershell
+```bash
 python -m unittest discover -s tests -v
 ```
